@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+backend/jobs/
+
+# Node
+node_modules/
+frontend/dist/
+
+# Misc
+.DS_Store
+.env
